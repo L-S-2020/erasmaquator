@@ -25,7 +25,7 @@
 
 
 // set GSM PIN, if any
-#define GSM_PIN "8142"
+#define GSM_PIN "1234"
 
 // Your GPRS credentials, if any
 const char apn[]      = "internet";
